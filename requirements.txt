@@ -1,0 +1,6 @@
+streamlit
+pandas
+simpy
+plotly
+supabase
+xlsxwriter
